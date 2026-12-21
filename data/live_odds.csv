@@ -1,359 +1,459 @@
 Game ID,Sport,Commence Time (UTC),Away Team,Home Team,Market,Bookmaker,Selection,Odds (American),Last Refreshed (UTC)
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,DraftKings,Kansas City Chiefs,-598,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,DraftKings,New England Patriots,445,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetUS,Kansas City Chiefs,-640,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetUS,New England Patriots,470,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,FanDuel,Kansas City Chiefs,-650,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,FanDuel,New England Patriots,480,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetOnline.ag,Kansas City Chiefs,-640,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetOnline.ag,New England Patriots,469,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,LowVig.ag,Kansas City Chiefs,-640,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,LowVig.ag,New England Patriots,469,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetRivers,Kansas City Chiefs,-625,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetRivers,New England Patriots,450,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetMGM,Kansas City Chiefs,-625,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetMGM,New England Patriots,475,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,MyBookie.ag,Kansas City Chiefs,-649,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,MyBookie.ag,New England Patriots,440,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,Bovada,Kansas City Chiefs,-625,2026-12-21T11:38:43+00:00
-20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,Bovada,New England Patriots,460,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,DraftKings,Houston Texans,-301,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,DraftKings,Philadelphia Eagles,245,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,FanDuel,Houston Texans,-300,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,FanDuel,Philadelphia Eagles,245,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetMGM,Houston Texans,-300,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetMGM,Philadelphia Eagles,250,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,MyBookie.ag,Houston Texans,-350,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,MyBookie.ag,Philadelphia Eagles,270,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetRivers,Houston Texans,-286,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetRivers,Philadelphia Eagles,230,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,Bovada,Houston Texans,-340,2026-12-21T11:38:43+00:00
-20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,Bovada,Philadelphia Eagles,270,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,DraftKings,Chicago Bears,-195,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,DraftKings,Green Bay Packers,163,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,FanDuel,Chicago Bears,-200,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,FanDuel,Green Bay Packers,168,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetMGM,Chicago Bears,-200,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetMGM,Green Bay Packers,165,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,MyBookie.ag,Chicago Bears,-210,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,MyBookie.ag,Green Bay Packers,169,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetRivers,Chicago Bears,-225,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetRivers,Green Bay Packers,180,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,Bovada,Chicago Bears,-205,2026-12-21T11:38:43+00:00
-20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,Bovada,Green Bay Packers,172,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,DraftKings,Buffalo Bills,-173,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,DraftKings,Denver Broncos,145,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,FanDuel,Buffalo Bills,-172,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,FanDuel,Denver Broncos,144,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetMGM,Buffalo Bills,-175,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetMGM,Denver Broncos,140,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,MyBookie.ag,Buffalo Bills,-175,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,MyBookie.ag,Denver Broncos,142,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetRivers,Buffalo Bills,-175,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetRivers,Denver Broncos,143,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,Bovada,Buffalo Bills,-170,2026-12-21T11:38:43+00:00
-20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,Bovada,Denver Broncos,145,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,DraftKings,Los Angeles Rams,188,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,DraftKings,Seattle Seahawks,-226,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,FanDuel,Los Angeles Rams,200,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,FanDuel,Seattle Seahawks,-245,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetMGM,Los Angeles Rams,195,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetMGM,Seattle Seahawks,-235,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,MyBookie.ag,Los Angeles Rams,181,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,MyBookie.ag,Seattle Seahawks,-228,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetRivers,Los Angeles Rams,190,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetRivers,Seattle Seahawks,-240,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,Bovada,Los Angeles Rams,205,2026-12-21T11:38:43+00:00
-20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,Bovada,Seattle Seahawks,-245,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,DraftKings,Cincinnati Bengals,-409,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,DraftKings,Indianapolis Colts,322,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,FanDuel,Cincinnati Bengals,-390,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,FanDuel,Indianapolis Colts,310,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetRivers,Cincinnati Bengals,-385,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetRivers,Indianapolis Colts,290,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,MyBookie.ag,Cincinnati Bengals,-350,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,MyBookie.ag,Indianapolis Colts,270,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetMGM,Cincinnati Bengals,-375,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetMGM,Indianapolis Colts,300,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,Bovada,Cincinnati Bengals,-350,2026-12-21T11:38:43+00:00
-20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,Bovada,Indianapolis Colts,275,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,DraftKings,Minnesota Vikings,-314,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,DraftKings,Washington Commanders,255,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,FanDuel,Minnesota Vikings,-270,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,FanDuel,Washington Commanders,220,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetRivers,Minnesota Vikings,-335,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetRivers,Washington Commanders,250,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetMGM,Minnesota Vikings,-285,2026-12-21T11:38:43+00:00
-20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetMGM,Washington Commanders,230,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,DraftKings,Arizona Cardinals,216,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,DraftKings,New Orleans Saints,-262,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,FanDuel,Arizona Cardinals,225,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,FanDuel,New Orleans Saints,-275,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetRivers,Arizona Cardinals,180,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetRivers,New Orleans Saints,-230,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,MyBookie.ag,Arizona Cardinals,208,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,MyBookie.ag,New Orleans Saints,-265,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetMGM,Arizona Cardinals,220,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetMGM,New Orleans Saints,-275,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,Bovada,Arizona Cardinals,220,2026-12-21T11:38:43+00:00
-20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,Bovada,New Orleans Saints,-270,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,DraftKings,Atlanta Falcons,136,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,DraftKings,Tampa Bay Buccaneers,-161,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,FanDuel,Atlanta Falcons,132,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,FanDuel,Tampa Bay Buccaneers,-154,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetRivers,Atlanta Falcons,123,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetRivers,Tampa Bay Buccaneers,-150,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,MyBookie.ag,Atlanta Falcons,131,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,MyBookie.ag,Tampa Bay Buccaneers,-162,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetMGM,Atlanta Falcons,130,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetMGM,Tampa Bay Buccaneers,-155,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,Bovada,Atlanta Falcons,138,2026-12-21T11:38:43+00:00
-20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,Bovada,Tampa Bay Buccaneers,-163,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,DraftKings,Baltimore Ravens,-139,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,DraftKings,Cleveland Browns,118,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,FanDuel,Baltimore Ravens,-144,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,FanDuel,Cleveland Browns,122,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetRivers,Baltimore Ravens,-136,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetRivers,Cleveland Browns,112,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,MyBookie.ag,Baltimore Ravens,-147,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,MyBookie.ag,Cleveland Browns,120,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetMGM,Baltimore Ravens,-145,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetMGM,Cleveland Browns,120,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,Bovada,Baltimore Ravens,-150,2026-12-21T11:38:43+00:00
-20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,Bovada,Cleveland Browns,130,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,DraftKings,Carolina Panthers,-129,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,DraftKings,Pittsburgh Steelers,109,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,FanDuel,Carolina Panthers,-126,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,FanDuel,Pittsburgh Steelers,108,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetRivers,Carolina Panthers,-125,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetRivers,Pittsburgh Steelers,104,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,MyBookie.ag,Carolina Panthers,-129,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,MyBookie.ag,Pittsburgh Steelers,105,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetMGM,Carolina Panthers,-130,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetMGM,Pittsburgh Steelers,110,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,Bovada,Carolina Panthers,-127,2026-12-21T11:38:43+00:00
-20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,Bovada,Pittsburgh Steelers,107,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,DraftKings,Los Angeles Chargers,-203,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,DraftKings,Miami Dolphins,170,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,FanDuel,Los Angeles Chargers,-215,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,FanDuel,Miami Dolphins,180,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetRivers,Los Angeles Chargers,-220,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetRivers,Miami Dolphins,175,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,MyBookie.ag,Los Angeles Chargers,-220,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,MyBookie.ag,Miami Dolphins,176,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetMGM,Los Angeles Chargers,-220,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetMGM,Miami Dolphins,180,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,Bovada,Los Angeles Chargers,-230,2026-12-21T11:38:43+00:00
-20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,Bovada,Miami Dolphins,190,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,DraftKings,New England Patriots,134,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,DraftKings,New York Jets,-159,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,FanDuel,New England Patriots,142,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,FanDuel,New York Jets,-168,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetRivers,New England Patriots,125,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetRivers,New York Jets,-162,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,MyBookie.ag,New England Patriots,134,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,MyBookie.ag,New York Jets,-165,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetMGM,New England Patriots,138,2026-12-21T11:38:43+00:00
-20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetMGM,New York Jets,-165,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,DraftKings,Las Vegas Raiders,-148,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,DraftKings,Tennessee Titans,125,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,FanDuel,Las Vegas Raiders,-142,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,FanDuel,Tennessee Titans,120,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetRivers,Las Vegas Raiders,-148,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetRivers,Tennessee Titans,120,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,MyBookie.ag,Las Vegas Raiders,-147,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,MyBookie.ag,Tennessee Titans,120,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetMGM,Las Vegas Raiders,-145,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetMGM,Tennessee Titans,120,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,Bovada,Las Vegas Raiders,-150,2026-12-21T11:38:43+00:00
-20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,Bovada,Tennessee Titans,130,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,DraftKings,Kansas City Chiefs,130,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,DraftKings,San Francisco 49ers,-153,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,FanDuel,Kansas City Chiefs,122,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,FanDuel,San Francisco 49ers,-144,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetRivers,Kansas City Chiefs,120,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetRivers,San Francisco 49ers,-148,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,MyBookie.ag,Kansas City Chiefs,124,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,MyBookie.ag,San Francisco 49ers,-153,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetMGM,Kansas City Chiefs,125,2026-12-21T11:38:43+00:00
-20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetMGM,San Francisco 49ers,-145,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,DraftKings,Dallas Cowboys,172,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,DraftKings,Jacksonville Jaguars,-206,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,FanDuel,Dallas Cowboys,164,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,FanDuel,Jacksonville Jaguars,-196,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetRivers,Dallas Cowboys,150,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetRivers,Jacksonville Jaguars,-182,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,MyBookie.ag,Dallas Cowboys,172,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,MyBookie.ag,Jacksonville Jaguars,-214,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetMGM,Dallas Cowboys,170,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetMGM,Jacksonville Jaguars,-210,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,Bovada,Dallas Cowboys,176,2026-12-21T11:38:43+00:00
-20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,Bovada,Jacksonville Jaguars,-215,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,DraftKings,Detroit Lions,-299,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,DraftKings,New York Giants,243,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,FanDuel,Detroit Lions,-295,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,FanDuel,New York Giants,240,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetRivers,Detroit Lions,-305,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetRivers,New York Giants,240,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetMGM,Detroit Lions,-295,2026-12-21T11:38:43+00:00
-20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetMGM,New York Giants,240,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,FanDuel,Charlotte Hornets,120,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,FanDuel,Philadelphia 76ers,-142,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,MyBookie.ag,Charlotte Hornets,118,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,MyBookie.ag,Philadelphia 76ers,-145,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,DraftKings,Charlotte Hornets,118,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,DraftKings,Philadelphia 76ers,-140,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetRivers,Charlotte Hornets,125,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetRivers,Philadelphia 76ers,-155,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,LowVig.ag,Charlotte Hornets,122,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,LowVig.ag,Philadelphia 76ers,-138,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetOnline.ag,Charlotte Hornets,120,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetOnline.ag,Philadelphia 76ers,-140,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetMGM,Charlotte Hornets,120,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetMGM,Philadelphia 76ers,-145,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,Bovada,Charlotte Hornets,120,2026-12-21T11:38:43+00:00
-20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,Bovada,Philadelphia 76ers,-140,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,FanDuel,Cleveland Cavaliers,-134,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,FanDuel,New York Knicks,114,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,DraftKings,Cleveland Cavaliers,-130,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,DraftKings,New York Knicks,110,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,MyBookie.ag,Cleveland Cavaliers,-137,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,MyBookie.ag,New York Knicks,112,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetOnline.ag,Cleveland Cavaliers,-130,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetOnline.ag,New York Knicks,110,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,LowVig.ag,Cleveland Cavaliers,-128,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,LowVig.ag,New York Knicks,112,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetMGM,Cleveland Cavaliers,-135,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetMGM,New York Knicks,110,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetRivers,Cleveland Cavaliers,-137,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetRivers,New York Knicks,112,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,Bovada,Cleveland Cavaliers,-120,2026-12-21T11:38:43+00:00
-20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,Bovada,New York Knicks,100,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,FanDuel,Orlando Magic,-510,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,FanDuel,Sacramento Kings,390,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,DraftKings,Orlando Magic,-524,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,DraftKings,Sacramento Kings,397,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,MyBookie.ag,Orlando Magic,-526,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,MyBookie.ag,Sacramento Kings,380,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,LowVig.ag,Orlando Magic,-503,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,LowVig.ag,Sacramento Kings,398,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetOnline.ag,Orlando Magic,-510,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetOnline.ag,Sacramento Kings,390,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetRivers,Orlando Magic,-590,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetRivers,Sacramento Kings,420,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,Bovada,Orlando Magic,-500,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,Bovada,Sacramento Kings,360,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetMGM,Orlando Magic,-525,2026-12-21T11:38:43+00:00
-20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetMGM,Sacramento Kings,400,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,FanDuel,Brooklyn Nets,205,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,FanDuel,Portland Trail Blazers,-250,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetRivers,Brooklyn Nets,195,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetRivers,Portland Trail Blazers,-250,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,DraftKings,Brooklyn Nets,214,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,DraftKings,Portland Trail Blazers,-261,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,MyBookie.ag,Brooklyn Nets,212,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,MyBookie.ag,Portland Trail Blazers,-270,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetOnline.ag,Brooklyn Nets,222,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetOnline.ag,Portland Trail Blazers,-270,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,LowVig.ag,Brooklyn Nets,225,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,LowVig.ag,Portland Trail Blazers,-267,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,Bovada,Brooklyn Nets,190,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,Bovada,Portland Trail Blazers,-230,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetMGM,Brooklyn Nets,210,2026-12-21T11:38:43+00:00
-20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetMGM,Portland Trail Blazers,-250,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,FanDuel,Chicago Bulls,245,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,FanDuel,Miami Heat,-300,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,DraftKings,Chicago Bulls,246,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,DraftKings,Miami Heat,-303,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,LowVig.ag,Chicago Bulls,248,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,LowVig.ag,Miami Heat,-297,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetOnline.ag,Chicago Bulls,245,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetOnline.ag,Miami Heat,-300,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,MyBookie.ag,Chicago Bulls,240,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,MyBookie.ag,Miami Heat,-310,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetRivers,Chicago Bulls,265,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetRivers,Miami Heat,-345,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,Bovada,Chicago Bulls,240,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,Bovada,Miami Heat,-290,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetMGM,Chicago Bulls,240,2026-12-21T11:38:43+00:00
-20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetMGM,Miami Heat,-300,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,FanDuel,Memphis Grizzlies,-190,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,FanDuel,New Orleans Pelicans,158,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,MyBookie.ag,Memphis Grizzlies,-180,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,MyBookie.ag,New Orleans Pelicans,146,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetRivers,Memphis Grizzlies,-195,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetRivers,New Orleans Pelicans,155,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,DraftKings,Memphis Grizzlies,-189,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,DraftKings,New Orleans Pelicans,158,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,LowVig.ag,Memphis Grizzlies,-195,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,LowVig.ag,New Orleans Pelicans,171,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetOnline.ag,Memphis Grizzlies,-195,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetOnline.ag,New Orleans Pelicans,170,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,Bovada,Memphis Grizzlies,-195,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,Bovada,New Orleans Pelicans,165,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetMGM,Memphis Grizzlies,-190,2026-12-21T11:38:43+00:00
-20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetMGM,New Orleans Pelicans,160,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,FanDuel,Milwaukee Bucks,590,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,FanDuel,San Antonio Spurs,-850,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,DraftKings,Milwaukee Bucks,610,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,DraftKings,San Antonio Spurs,-920,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,MyBookie.ag,Milwaukee Bucks,682,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,MyBookie.ag,San Antonio Spurs,-1262,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetRivers,Milwaukee Bucks,650,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetRivers,San Antonio Spurs,-1115,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetMGM,Milwaukee Bucks,675,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetMGM,San Antonio Spurs,-900,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,LowVig.ag,Milwaukee Bucks,657,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,LowVig.ag,San Antonio Spurs,-931,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetOnline.ag,Milwaukee Bucks,637,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetOnline.ag,San Antonio Spurs,-950,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,Bovada,Milwaukee Bucks,600,2026-12-21T11:38:43+00:00
-20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,Bovada,San Antonio Spurs,-950,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,FanDuel,Minnesota Timberwolves,-335,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,FanDuel,Phoenix Suns,270,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetRivers,Minnesota Timberwolves,-400,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetRivers,Phoenix Suns,310,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,MyBookie.ag,Minnesota Timberwolves,-350,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,MyBookie.ag,Phoenix Suns,270,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,DraftKings,Minnesota Timberwolves,-337,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,DraftKings,Phoenix Suns,271,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,Bovada,Minnesota Timberwolves,-360,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,Bovada,Phoenix Suns,280,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,LowVig.ag,Minnesota Timberwolves,-322,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,LowVig.ag,Phoenix Suns,267,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetMGM,Minnesota Timberwolves,-325,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetMGM,Phoenix Suns,260,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetOnline.ag,Minnesota Timberwolves,-325,2026-12-21T11:38:43+00:00
-20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetOnline.ag,Phoenix Suns,263,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,FanDuel,Indiana Pacers,315,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,FanDuel,Los Angeles Lakers,-400,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,MyBookie.ag,Indiana Pacers,310,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,MyBookie.ag,Los Angeles Lakers,-410,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,DraftKings,Indiana Pacers,311,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,DraftKings,Los Angeles Lakers,-394,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetMGM,Indiana Pacers,310,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetMGM,Los Angeles Lakers,-375,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetRivers,Indiana Pacers,350,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetRivers,Los Angeles Lakers,-480,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,LowVig.ag,Indiana Pacers,311,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,LowVig.ag,Los Angeles Lakers,-380,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetOnline.ag,Indiana Pacers,306,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetOnline.ag,Los Angeles Lakers,-385,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,Bovada,Indiana Pacers,315,2026-12-21T11:38:43+00:00
-20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,Bovada,Los Angeles Lakers,-420,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,FanDuel,Denver Nuggets,-360,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,FanDuel,Los Angeles Clippers,290,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,MyBookie.ag,Denver Nuggets,-340,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,MyBookie.ag,Los Angeles Clippers,260,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,DraftKings,Denver Nuggets,-335,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,DraftKings,Los Angeles Clippers,269,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetMGM,Denver Nuggets,-325,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetMGM,Los Angeles Clippers,270,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetRivers,Denver Nuggets,-375,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetRivers,Los Angeles Clippers,290,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,LowVig.ag,Denver Nuggets,-327,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,LowVig.ag,Los Angeles Clippers,271,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetOnline.ag,Denver Nuggets,-330,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetOnline.ag,Los Angeles Clippers,267,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,Bovada,Denver Nuggets,-340,2026-12-21T11:38:43+00:00
-20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,Bovada,Los Angeles Clippers,270,2026-12-21T11:38:43+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,DraftKings,Kansas City Chiefs,-630,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,DraftKings,New England Patriots,464,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetUS,Kansas City Chiefs,-585,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetUS,New England Patriots,445,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,FanDuel,Kansas City Chiefs,-770,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,FanDuel,New England Patriots,540,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetOnline.ag,Kansas City Chiefs,-585,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetOnline.ag,New England Patriots,437,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,LowVig.ag,Kansas City Chiefs,-585,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,LowVig.ag,New England Patriots,437,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetRivers,Kansas City Chiefs,-625,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetRivers,New England Patriots,450,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetMGM,Kansas City Chiefs,-700,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,BetMGM,New England Patriots,525,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,MyBookie.ag,Kansas City Chiefs,-637,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,MyBookie.ag,New England Patriots,472,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,Bovada,Kansas City Chiefs,-585,2026-12-21T20:47:56+00:00
+20261222-NEP-KCC,americanfootball_nfl,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,h2h,Bovada,New England Patriots,435,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,DraftKings,Houston Texans,-322,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,DraftKings,Philadelphia Eagles,260,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,FanDuel,Houston Texans,-360,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,FanDuel,Philadelphia Eagles,290,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetMGM,Houston Texans,-325,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetMGM,Philadelphia Eagles,270,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,MyBookie.ag,Houston Texans,-350,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,MyBookie.ag,Philadelphia Eagles,270,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetUS,Houston Texans,-320,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetUS,Philadelphia Eagles,260,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,LowVig.ag,Houston Texans,-330,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,LowVig.ag,Philadelphia Eagles,267,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetOnline.ag,Houston Texans,-330,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetOnline.ag,Philadelphia Eagles,267,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetRivers,Houston Texans,-345,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,BetRivers,Philadelphia Eagles,265,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,Bovada,Houston Texans,-330,2026-12-21T20:47:56+00:00
+20261225-HT-PE,americanfootball_nfl,2026-12-25T01:15:00Z,Houston Texans,Philadelphia Eagles,h2h,Bovada,Philadelphia Eagles,265,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,DraftKings,Chicago Bears,-187,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,DraftKings,Green Bay Packers,157,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,FanDuel,Chicago Bears,-200,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,FanDuel,Green Bay Packers,168,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetMGM,Chicago Bears,-200,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetMGM,Green Bay Packers,160,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,MyBookie.ag,Chicago Bears,-206,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,MyBookie.ag,Green Bay Packers,167,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetUS,Chicago Bears,-200,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetUS,Green Bay Packers,170,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetOnline.ag,Chicago Bears,-190,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetOnline.ag,Green Bay Packers,165,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,LowVig.ag,Chicago Bears,-190,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,LowVig.ag,Green Bay Packers,165,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetRivers,Chicago Bears,-210,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,BetRivers,Green Bay Packers,170,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,Bovada,Chicago Bears,-195,2026-12-21T20:47:56+00:00
+20261225-GBP-CB,americanfootball_nfl,2026-12-25T18:00:00Z,Green Bay Packers,Chicago Bears,h2h,Bovada,Green Bay Packers,167,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,DraftKings,Buffalo Bills,-173,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,DraftKings,Denver Broncos,146,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,FanDuel,Buffalo Bills,-168,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,FanDuel,Denver Broncos,142,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetMGM,Buffalo Bills,-175,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetMGM,Denver Broncos,145,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,MyBookie.ag,Buffalo Bills,-174,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,MyBookie.ag,Denver Broncos,141,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetUS,Buffalo Bills,-165,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetUS,Denver Broncos,142,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetOnline.ag,Buffalo Bills,-165,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetOnline.ag,Denver Broncos,145,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,LowVig.ag,Buffalo Bills,-165,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,LowVig.ag,Denver Broncos,145,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetRivers,Buffalo Bills,-180,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,BetRivers,Denver Broncos,145,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,Bovada,Buffalo Bills,-170,2026-12-21T20:47:56+00:00
+20261225-BB-DB,americanfootball_nfl,2026-12-25T21:30:00Z,Buffalo Bills,Denver Broncos,h2h,Bovada,Denver Broncos,145,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,DraftKings,Los Angeles Rams,172,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,DraftKings,Seattle Seahawks,-206,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,FanDuel,Los Angeles Rams,172,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,FanDuel,Seattle Seahawks,-205,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetMGM,Los Angeles Rams,170,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetMGM,Seattle Seahawks,-210,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetUS,Los Angeles Rams,170,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetUS,Seattle Seahawks,-200,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,MyBookie.ag,Los Angeles Rams,167,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,MyBookie.ag,Seattle Seahawks,-208,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetOnline.ag,Los Angeles Rams,174,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetOnline.ag,Seattle Seahawks,-200,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,LowVig.ag,Los Angeles Rams,174,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,LowVig.ag,Seattle Seahawks,-200,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetRivers,Los Angeles Rams,165,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,BetRivers,Seattle Seahawks,-205,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,Bovada,Los Angeles Rams,172,2026-12-21T20:47:56+00:00
+20261226-LAR-SS,americanfootball_nfl,2026-12-26T01:15:00Z,Los Angeles Rams,Seattle Seahawks,h2h,Bovada,Seattle Seahawks,-205,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,DraftKings,Cincinnati Bengals,-377,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,DraftKings,Indianapolis Colts,300,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,FanDuel,Cincinnati Bengals,-335,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,FanDuel,Indianapolis Colts,270,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetOnline.ag,Cincinnati Bengals,-330,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetOnline.ag,Indianapolis Colts,267,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,LowVig.ag,Cincinnati Bengals,-330,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,LowVig.ag,Indianapolis Colts,267,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetRivers,Cincinnati Bengals,-375,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetRivers,Indianapolis Colts,275,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,MyBookie.ag,Cincinnati Bengals,-340,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,MyBookie.ag,Indianapolis Colts,255,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetMGM,Cincinnati Bengals,-350,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,BetMGM,Indianapolis Colts,275,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,Bovada,Cincinnati Bengals,-330,2026-12-21T20:47:56+00:00
+20261226-CB-IC,americanfootball_nfl,2026-12-26T21:30:00Z,Cincinnati Bengals,Indianapolis Colts,h2h,Bovada,Indianapolis Colts,265,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,DraftKings,Minnesota Vikings,-322,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,DraftKings,Washington Commanders,261,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetUS,Minnesota Vikings,-290,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetUS,Washington Commanders,240,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,FanDuel,Minnesota Vikings,-340,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,FanDuel,Washington Commanders,275,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetRivers,Minnesota Vikings,-345,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetRivers,Washington Commanders,260,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,MyBookie.ag,Minnesota Vikings,-340,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,MyBookie.ag,Washington Commanders,260,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetMGM,Minnesota Vikings,-325,2026-12-21T20:47:56+00:00
+20261227-WC-MV,americanfootball_nfl,2026-12-27T01:00:00Z,Washington Commanders,Minnesota Vikings,h2h,BetMGM,Washington Commanders,260,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,DraftKings,Arizona Cardinals,220,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,DraftKings,New Orleans Saints,-268,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetUS,Arizona Cardinals,238,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetUS,New Orleans Saints,-285,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,FanDuel,Arizona Cardinals,220,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,FanDuel,New Orleans Saints,-270,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetOnline.ag,Arizona Cardinals,234,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetOnline.ag,New Orleans Saints,-285,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,LowVig.ag,Arizona Cardinals,234,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,LowVig.ag,New Orleans Saints,-285,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetRivers,Arizona Cardinals,215,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetRivers,New Orleans Saints,-278,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,MyBookie.ag,Arizona Cardinals,214,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,MyBookie.ag,New Orleans Saints,-270,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetMGM,Arizona Cardinals,220,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,BetMGM,New Orleans Saints,-275,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,Bovada,Arizona Cardinals,220,2026-12-21T20:47:56+00:00
+20261227-AC-NOS,americanfootball_nfl,2026-12-27T18:00:00Z,Arizona Cardinals,New Orleans Saints,h2h,Bovada,New Orleans Saints,-270,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,DraftKings,Atlanta Falcons,134,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,DraftKings,Tampa Bay Buccaneers,-158,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,FanDuel,Atlanta Falcons,140,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,FanDuel,Tampa Bay Buccaneers,-166,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetUS,Atlanta Falcons,138,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetUS,Tampa Bay Buccaneers,-160,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetOnline.ag,Atlanta Falcons,138,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetOnline.ag,Tampa Bay Buccaneers,-158,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,LowVig.ag,Atlanta Falcons,138,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,LowVig.ag,Tampa Bay Buccaneers,-158,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetRivers,Atlanta Falcons,125,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetRivers,Tampa Bay Buccaneers,-157,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,MyBookie.ag,Atlanta Falcons,133,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,MyBookie.ag,Tampa Bay Buccaneers,-163,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetMGM,Atlanta Falcons,135,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,BetMGM,Tampa Bay Buccaneers,-160,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,Bovada,Atlanta Falcons,138,2026-12-21T20:47:56+00:00
+20261227-TBB-AF,americanfootball_nfl,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,Atlanta Falcons,h2h,Bovada,Tampa Bay Buccaneers,-163,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,DraftKings,Baltimore Ravens,-139,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,DraftKings,Cleveland Browns,117,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetUS,Baltimore Ravens,-150,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetUS,Cleveland Browns,129,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,FanDuel,Baltimore Ravens,-144,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,FanDuel,Cleveland Browns,122,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,LowVig.ag,Baltimore Ravens,-150,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,LowVig.ag,Cleveland Browns,130,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetOnline.ag,Baltimore Ravens,-150,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetOnline.ag,Cleveland Browns,130,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetRivers,Baltimore Ravens,-162,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetRivers,Cleveland Browns,130,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,MyBookie.ag,Baltimore Ravens,-149,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,MyBookie.ag,Cleveland Browns,122,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetMGM,Baltimore Ravens,-145,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,BetMGM,Cleveland Browns,125,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,Bovada,Baltimore Ravens,-150,2026-12-21T20:47:56+00:00
+20261227-CB-BR,americanfootball_nfl,2026-12-27T18:00:00Z,Cleveland Browns,Baltimore Ravens,h2h,Bovada,Cleveland Browns,130,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,DraftKings,Carolina Panthers,-150,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,DraftKings,Pittsburgh Steelers,127,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetUS,Carolina Panthers,-155,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetUS,Pittsburgh Steelers,134,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,FanDuel,Carolina Panthers,-158,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,FanDuel,Pittsburgh Steelers,134,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetOnline.ag,Carolina Panthers,-155,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetOnline.ag,Pittsburgh Steelers,135,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,LowVig.ag,Carolina Panthers,-155,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,LowVig.ag,Pittsburgh Steelers,135,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetRivers,Carolina Panthers,-157,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetRivers,Pittsburgh Steelers,125,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetMGM,Carolina Panthers,-155,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,BetMGM,Pittsburgh Steelers,130,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,Bovada,Carolina Panthers,-160,2026-12-21T20:47:56+00:00
+20261227-CP-PS,americanfootball_nfl,2026-12-27T18:00:00Z,Carolina Panthers,Pittsburgh Steelers,h2h,Bovada,Pittsburgh Steelers,135,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,DraftKings,Los Angeles Chargers,-223,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,DraftKings,Miami Dolphins,186,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,FanDuel,Los Angeles Chargers,-220,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,FanDuel,Miami Dolphins,184,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetUS,Los Angeles Chargers,-225,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetUS,Miami Dolphins,190,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetOnline.ag,Los Angeles Chargers,-225,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetOnline.ag,Miami Dolphins,189,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,LowVig.ag,Los Angeles Chargers,-225,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,LowVig.ag,Miami Dolphins,189,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetRivers,Los Angeles Chargers,-225,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetRivers,Miami Dolphins,175,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,MyBookie.ag,Los Angeles Chargers,-228,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,MyBookie.ag,Miami Dolphins,182,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetMGM,Los Angeles Chargers,-225,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,BetMGM,Miami Dolphins,185,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,Bovada,Los Angeles Chargers,-225,2026-12-21T20:47:56+00:00
+20261227-LAC-MD,americanfootball_nfl,2026-12-27T18:00:00Z,Los Angeles Chargers,Miami Dolphins,h2h,Bovada,Miami Dolphins,185,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,DraftKings,New England Patriots,134,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,DraftKings,New York Jets,-159,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,FanDuel,New England Patriots,148,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,FanDuel,New York Jets,-176,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetUS,New England Patriots,138,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetUS,New York Jets,-160,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetRivers,New England Patriots,130,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetRivers,New York Jets,-162,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,MyBookie.ag,New England Patriots,137,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,MyBookie.ag,New York Jets,-168,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetMGM,New England Patriots,140,2026-12-21T20:47:56+00:00
+20261227-NEP-NYJ,americanfootball_nfl,2026-12-27T18:00:00Z,New England Patriots,New York Jets,h2h,BetMGM,New York Jets,-165,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,DraftKings,Las Vegas Raiders,-155,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,DraftKings,Tennessee Titans,131,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetUS,Las Vegas Raiders,-145,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetUS,Tennessee Titans,125,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,FanDuel,Las Vegas Raiders,-156,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,FanDuel,Tennessee Titans,132,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,LowVig.ag,Las Vegas Raiders,-147,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,LowVig.ag,Tennessee Titans,127,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetOnline.ag,Las Vegas Raiders,-147,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetOnline.ag,Tennessee Titans,127,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetRivers,Las Vegas Raiders,-155,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetRivers,Tennessee Titans,125,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,MyBookie.ag,Las Vegas Raiders,-159,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,MyBookie.ag,Tennessee Titans,129,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetMGM,Las Vegas Raiders,-150,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,BetMGM,Tennessee Titans,125,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,Bovada,Las Vegas Raiders,-145,2026-12-21T20:47:56+00:00
+20261227-TT-LVR,americanfootball_nfl,2026-12-27T21:05:00Z,Tennessee Titans,Las Vegas Raiders,h2h,Bovada,Tennessee Titans,125,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,DraftKings,Kansas City Chiefs,131,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,DraftKings,San Francisco 49ers,-155,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetUS,Kansas City Chiefs,134,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetUS,San Francisco 49ers,-155,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,FanDuel,Kansas City Chiefs,126,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,FanDuel,San Francisco 49ers,-148,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetRivers,Kansas City Chiefs,120,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetRivers,San Francisco 49ers,-148,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,MyBookie.ag,Kansas City Chiefs,128,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,MyBookie.ag,San Francisco 49ers,-157,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetMGM,Kansas City Chiefs,125,2026-12-21T20:47:56+00:00
+20261227-SF4-KCC,americanfootball_nfl,2026-12-27T21:25:00Z,San Francisco 49ers,Kansas City Chiefs,h2h,BetMGM,San Francisco 49ers,-150,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,DraftKings,Dallas Cowboys,173,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,DraftKings,Jacksonville Jaguars,-208,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,FanDuel,Dallas Cowboys,166,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,FanDuel,Jacksonville Jaguars,-198,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetUS,Dallas Cowboys,180,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetUS,Jacksonville Jaguars,-210,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetOnline.ag,Dallas Cowboys,180,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetOnline.ag,Jacksonville Jaguars,-210,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,LowVig.ag,Dallas Cowboys,180,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,LowVig.ag,Jacksonville Jaguars,-210,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetRivers,Dallas Cowboys,150,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetRivers,Jacksonville Jaguars,-182,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,MyBookie.ag,Dallas Cowboys,172,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,MyBookie.ag,Jacksonville Jaguars,-214,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetMGM,Dallas Cowboys,175,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,BetMGM,Jacksonville Jaguars,-210,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,Bovada,Dallas Cowboys,175,2026-12-21T20:47:56+00:00
+20261228-JJ-DC,americanfootball_nfl,2026-12-28T01:20:00Z,Jacksonville Jaguars,Dallas Cowboys,h2h,Bovada,Jacksonville Jaguars,-210,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,DraftKings,Detroit Lions,-274,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,DraftKings,New York Giants,225,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,FanDuel,Detroit Lions,-300,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,FanDuel,New York Giants,245,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetUS,Detroit Lions,-280,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetUS,New York Giants,235,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetRivers,Detroit Lions,-305,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetRivers,New York Giants,240,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetMGM,Detroit Lions,-285,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,BetMGM,New York Giants,230,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,MyBookie.ag,Detroit Lions,-290,2026-12-21T20:47:56+00:00
+20261229-NYG-DL,americanfootball_nfl,2026-12-29T01:15:00Z,New York Giants,Detroit Lions,h2h,MyBookie.ag,New York Giants,224,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,FanDuel,Charlotte Hornets,106,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,FanDuel,Philadelphia 76ers,-124,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,MyBookie.ag,Charlotte Hornets,102,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,MyBookie.ag,Philadelphia 76ers,-126,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,DraftKings,Charlotte Hornets,104,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,DraftKings,Philadelphia 76ers,-124,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetRivers,Charlotte Hornets,102,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetRivers,Philadelphia 76ers,-122,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,LowVig.ag,Charlotte Hornets,105,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,LowVig.ag,Philadelphia 76ers,-121,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetOnline.ag,Charlotte Hornets,103,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetOnline.ag,Philadelphia 76ers,-123,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetMGM,Charlotte Hornets,105,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetMGM,Philadelphia 76ers,-125,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,Bovada,Charlotte Hornets,105,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,Bovada,Philadelphia 76ers,-125,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetUS,Charlotte Hornets,105,2026-12-21T20:47:56+00:00
+20261222-P7-CH,basketball_nba,2026-12-22T00:10:00Z,Philadelphia 76ers,Charlotte Hornets,h2h,BetUS,Philadelphia 76ers,-125,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,FanDuel,Cleveland Cavaliers,-122,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,FanDuel,New York Knicks,104,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,DraftKings,Cleveland Cavaliers,-121,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,DraftKings,New York Knicks,102,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,MyBookie.ag,Cleveland Cavaliers,-125,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,MyBookie.ag,New York Knicks,102,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetOnline.ag,Cleveland Cavaliers,-122,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetOnline.ag,New York Knicks,102,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,LowVig.ag,Cleveland Cavaliers,-120,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,LowVig.ag,New York Knicks,104,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetMGM,Cleveland Cavaliers,-120,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetMGM,New York Knicks,100,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetRivers,Cleveland Cavaliers,-124,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetRivers,New York Knicks,102,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,Bovada,Cleveland Cavaliers,-120,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,Bovada,New York Knicks,100,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetUS,Cleveland Cavaliers,-120,2026-12-21T20:47:56+00:00
+20261222-NYK-CC,basketball_nba,2026-12-22T00:10:00Z,New York Knicks,Cleveland Cavaliers,h2h,BetUS,New York Knicks,100,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,FanDuel,Orlando Magic,-480,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,FanDuel,Sacramento Kings,370,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,DraftKings,Orlando Magic,-537,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,DraftKings,Sacramento Kings,406,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,MyBookie.ag,Orlando Magic,-461,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,MyBookie.ag,Sacramento Kings,340,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,LowVig.ag,Orlando Magic,-513,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,LowVig.ag,Sacramento Kings,404,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetOnline.ag,Orlando Magic,-520,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetOnline.ag,Sacramento Kings,396,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetRivers,Orlando Magic,-590,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetRivers,Sacramento Kings,410,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,Bovada,Orlando Magic,-510,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,Bovada,Sacramento Kings,370,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetMGM,Orlando Magic,-525,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetMGM,Sacramento Kings,400,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetUS,Orlando Magic,-520,2026-12-21T20:47:56+00:00
+20261222-SK-OM,basketball_nba,2026-12-22T00:10:00Z,Sacramento Kings,Orlando Magic,h2h,BetUS,Sacramento Kings,400,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,FanDuel,Brooklyn Nets,280,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,FanDuel,Portland Trail Blazers,-350,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetRivers,Brooklyn Nets,275,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetRivers,Portland Trail Blazers,-360,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,DraftKings,Brooklyn Nets,277,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,DraftKings,Portland Trail Blazers,-346,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,MyBookie.ag,Brooklyn Nets,275,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,MyBookie.ag,Portland Trail Blazers,-360,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetOnline.ag,Brooklyn Nets,280,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetOnline.ag,Portland Trail Blazers,-350,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,LowVig.ag,Brooklyn Nets,285,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,LowVig.ag,Portland Trail Blazers,-345,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,Bovada,Brooklyn Nets,270,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,Bovada,Portland Trail Blazers,-340,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetMGM,Brooklyn Nets,280,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetMGM,Portland Trail Blazers,-350,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetUS,Brooklyn Nets,280,2026-12-21T20:47:56+00:00
+20261222-PTB-BN,basketball_nba,2026-12-22T00:40:00Z,Portland Trail Blazers,Brooklyn Nets,h2h,BetUS,Portland Trail Blazers,-350,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,FanDuel,Chicago Bulls,220,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,FanDuel,Miami Heat,-270,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,DraftKings,Chicago Bulls,228,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,DraftKings,Miami Heat,-279,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,LowVig.ag,Chicago Bulls,233,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,LowVig.ag,Miami Heat,-277,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetOnline.ag,Chicago Bulls,230,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetOnline.ag,Miami Heat,-280,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,MyBookie.ag,Chicago Bulls,214,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,MyBookie.ag,Miami Heat,-275,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetRivers,Chicago Bulls,240,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetRivers,Miami Heat,-305,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,Bovada,Chicago Bulls,220,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,Bovada,Miami Heat,-270,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetMGM,Chicago Bulls,210,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetMGM,Miami Heat,-275,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetUS,Chicago Bulls,235,2026-12-21T20:47:56+00:00
+20261222-CB-MH,basketball_nba,2026-12-22T00:40:00Z,Chicago Bulls,Miami Heat,h2h,BetUS,Miami Heat,-280,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,FanDuel,Memphis Grizzlies,-190,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,FanDuel,New Orleans Pelicans,160,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,MyBookie.ag,Memphis Grizzlies,-188,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,MyBookie.ag,New Orleans Pelicans,152,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetRivers,Memphis Grizzlies,-200,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetRivers,New Orleans Pelicans,163,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,DraftKings,Memphis Grizzlies,-185,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,DraftKings,New Orleans Pelicans,155,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,LowVig.ag,Memphis Grizzlies,-185,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,LowVig.ag,New Orleans Pelicans,162,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetOnline.ag,Memphis Grizzlies,-185,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetOnline.ag,New Orleans Pelicans,161,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,Bovada,Memphis Grizzlies,-175,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,Bovada,New Orleans Pelicans,150,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetMGM,Memphis Grizzlies,-185,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetMGM,New Orleans Pelicans,155,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetUS,Memphis Grizzlies,-185,2026-12-21T20:47:56+00:00
+20261222-MG-NOP,basketball_nba,2026-12-22T01:10:00Z,Memphis Grizzlies,New Orleans Pelicans,h2h,BetUS,New Orleans Pelicans,159,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,FanDuel,Milwaukee Bucks,410,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,FanDuel,San Antonio Spurs,-550,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,DraftKings,Milwaukee Bucks,360,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,DraftKings,San Antonio Spurs,-467,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,MyBookie.ag,Milwaukee Bucks,370,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,MyBookie.ag,San Antonio Spurs,-526,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetRivers,Milwaukee Bucks,410,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetRivers,San Antonio Spurs,-590,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetMGM,Milwaukee Bucks,400,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetMGM,San Antonio Spurs,-500,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,LowVig.ag,Milwaukee Bucks,377,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,LowVig.ag,San Antonio Spurs,-474,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetOnline.ag,Milwaukee Bucks,370,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetOnline.ag,San Antonio Spurs,-480,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,Bovada,Milwaukee Bucks,370,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,Bovada,San Antonio Spurs,-510,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetUS,Milwaukee Bucks,378,2026-12-21T20:47:56+00:00
+20261222-MB-SAS,basketball_nba,2026-12-22T01:10:00Z,Milwaukee Bucks,San Antonio Spurs,h2h,BetUS,San Antonio Spurs,-480,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,FanDuel,Minnesota Timberwolves,-330,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,FanDuel,Phoenix Suns,265,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetRivers,Minnesota Timberwolves,-345,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetRivers,Phoenix Suns,270,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,MyBookie.ag,Minnesota Timberwolves,-330,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,MyBookie.ag,Phoenix Suns,255,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,DraftKings,Minnesota Timberwolves,-338,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,DraftKings,Phoenix Suns,272,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,Bovada,Minnesota Timberwolves,-330,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,Bovada,Phoenix Suns,265,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,LowVig.ag,Minnesota Timberwolves,-345,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,LowVig.ag,Phoenix Suns,285,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetMGM,Minnesota Timberwolves,-325,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetMGM,Phoenix Suns,270,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetOnline.ag,Minnesota Timberwolves,-350,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetOnline.ag,Phoenix Suns,280,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetUS,Minnesota Timberwolves,-350,2026-12-21T20:47:56+00:00
+20261222-PS-MT,basketball_nba,2026-12-22T01:10:00Z,Phoenix Suns,Minnesota Timberwolves,h2h,BetUS,Phoenix Suns,280,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,FanDuel,Indiana Pacers,320,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,FanDuel,Los Angeles Lakers,-405,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,MyBookie.ag,Indiana Pacers,300,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,MyBookie.ag,Los Angeles Lakers,-410,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,DraftKings,Indiana Pacers,319,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,DraftKings,Los Angeles Lakers,-406,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetMGM,Indiana Pacers,320,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetMGM,Los Angeles Lakers,-400,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetRivers,Indiana Pacers,360,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetRivers,Los Angeles Lakers,-480,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,LowVig.ag,Indiana Pacers,329,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,LowVig.ag,Los Angeles Lakers,-405,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetOnline.ag,Indiana Pacers,324,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetOnline.ag,Los Angeles Lakers,-410,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,Bovada,Indiana Pacers,310,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,Bovada,Los Angeles Lakers,-415,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetUS,Indiana Pacers,325,2026-12-21T20:47:56+00:00
+20261222-IP-LAL,basketball_nba,2026-12-22T03:10:00Z,Indiana Pacers,Los Angeles Lakers,h2h,BetUS,Los Angeles Lakers,-410,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,FanDuel,Denver Nuggets,-460,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,FanDuel,Los Angeles Clippers,360,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,MyBookie.ag,Denver Nuggets,-536,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,MyBookie.ag,Los Angeles Clippers,386,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,DraftKings,Denver Nuggets,-484,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,DraftKings,Los Angeles Clippers,372,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetMGM,Denver Nuggets,-500,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetMGM,Los Angeles Clippers,380,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetRivers,Denver Nuggets,-530,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetRivers,Los Angeles Clippers,375,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,LowVig.ag,Denver Nuggets,-479,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,LowVig.ag,Los Angeles Clippers,381,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetOnline.ag,Denver Nuggets,-485,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetOnline.ag,Los Angeles Clippers,374,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,Bovada,Denver Nuggets,-480,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,Bovada,Los Angeles Clippers,350,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetUS,Denver Nuggets,-485,2026-12-21T20:47:56+00:00
+20261222-DN-LAC,basketball_nba,2026-12-22T03:40:00Z,Denver Nuggets,Los Angeles Clippers,h2h,BetUS,Los Angeles Clippers,380,2026-12-21T20:47:56+00:00
